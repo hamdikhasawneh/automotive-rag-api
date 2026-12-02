@@ -1,0 +1,129 @@
+[
+  {
+    "id": 1,
+    "question": "How does the BMW Lane Change Assistant differ from Active Lane Change in who initiates and confirms a lane change?",
+    "pages": [
+      "BMW:12",
+      "BMW:13"
+    ],
+    "expected": "Lane Change Assistant requires Assisted Driving or Assisted Driving Plus and the driver moves the indicator lever. On vehicles equipped with Highway Assistant, Active Lane Change can suggest a change based on traffic flow, and the driver confirms with the indicator or a glance at the corresponding mirror."
+  },
+  {
+    "id": 2,
+    "question": "Can pressing the brake pedal interrupt the BMW Emergency Stop Assistant procedure?",
+    "pages": [
+      "BMW:17"
+    ],
+    "expected": "No. The guide explicitly states braking does not interrupt the procedure."
+  },
+  {
+    "id": 3,
+    "question": "What does it do once the vehicle is at a standstill?",
+    "pages": [
+      "BMW:17"
+    ],
+    "expected": "Following the previous Emergency Stop Assistant question, it activates the hazard lights and triggers an automatic emergency call.",
+    "followup": true
+  },
+  {
+    "id": 4,
+    "question": "What maximum load does the Ford Bronco quick guide recommend for the roof rack while driving versus while stationary?",
+    "pages": [
+      "Bronco:24"
+    ],
+    "expected": "110 lb (50 kg) moving and 450 lb (204 kg) stationary, if equipped. Load the affixed crossbars, not the roof panel, and secure the load."
+  },
+  {
+    "id": 5,
+    "question": "Does the Ford Bronco Rear Occupant Alert System actually detect people or objects in the rear seat?",
+    "pages": [
+      "Bronco:24"
+    ],
+    "expected": "No. It monitors when rear doors open and close and reminds the driver to check when the ignition is switched off."
+  },
+  {
+    "id": 6,
+    "question": "How should a phone sit on the Ford Bronco wireless accessory charger, and when does charging stop?",
+    "pages": [
+      "Bronco:27"
+    ],
+    "expected": "One Qi-compatible device centered on the charging surface with its charging side down. Charging stops once fully charged. Feature is equipment-dependent."
+  },
+  {
+    "id": 7,
+    "question": "What does Mustang Mach-E BlueCruise do when the driver ignores its distraction warnings?",
+    "pages": [
+      "Mach-E:23"
+    ],
+    "expected": "It monitors eyes and head position, prompts in the cluster and sounds a chime. If the driver does not respond, it eventually slows the vehicle to a low speed."
+  },
+  {
+    "id": 8,
+    "question": "What should I do if it cancels because lane markings disappear?",
+    "pages": [
+      "Mach-E:23"
+    ],
+    "expected": "Following the previous BlueCruise question, the guide says a tone and cluster message occur, the icon changes to a wheel with hands, and the driver should put their hands back on the wheel.",
+    "followup": true
+  },
+  {
+    "id": 9,
+    "question": "Before towing a Mustang Mach-E or taking it through an automatic car wash, what should I do with Auto Hold?",
+    "pages": [
+      "Mach-E:27"
+    ],
+    "expected": "Switch Auto Hold off before either towing or an automatic car wash."
+  },
+  {
+    "id": 10,
+    "question": "Compare what Porsche Cayenne Lane Change Assist and BMW Active Blind Spot Detection do when a vehicle approaches from behind.",
+    "pages": [
+      "Porsche:6",
+      "BMW:16"
+    ],
+    "expected": "Both provide a warning for rear-approaching or blind-spot vehicles. Porsche describes an indicator and rear monitoring in turning-off situations. BMW specifies warning above 12 mph, a mirror LED and flashing/vibration for a critical maneuver, with steering intervention above 40 mph if the driver does not react and approaches the object. Do not infer Porsche cannot intervene from silence."
+  },
+  {
+    "id": 11,
+    "question": "After ending charging on the Porsche Cayenne E-Hybrid, how long do I have to disconnect the charging cable after pressing its release button?",
+    "pages": [
+      "Porsche:20"
+    ],
+    "expected": "Disconnect within 20 seconds after pressing the release button. Press button C to end charging."
+  },
+  {
+    "id": 12,
+    "question": "What happens if I move the turn signal lever to the second position during Toyota Land Cruiser Lane Change Assist operation?",
+    "pages": [
+      "Toyota:20",
+      "Toyota:21"
+    ],
+    "expected": "LCA may cancel during operation, notifying the driver by display and buzzer. The first position is operational for LCA and the second is not."
+  },
+  {
+    "id": 13,
+    "question": "Once the Toyota Land Cruiser Emergency Driving Stop System has reached the deceleration stop phase, which assistance functions stay unavailable after cancellation and until restart?",
+    "pages": [
+      "Toyota:24"
+    ],
+    "expected": "LTA, LCA if equipped, and Traffic Jam Assist if equipped stay unavailable until the hybrid system restarts, even if the Emergency Driving Stop System is canceled."
+  },
+  {
+    "id": 14,
+    "question": "What is the replacement price of the Porsche Cayenne Lane Change Assist module?",
+    "pages": [
+      "Porsche:6"
+    ],
+    "expected": "Abstain. The supplied guide describes Lane Change Assist operation and gives no module replacement price."
+  },
+  {
+    "id": 15,
+    "question": "What is the replacement cost of the Toyota Land Cruiser driver monitor camera?",
+    "pages": [
+      "Toyota:6",
+      "Toyota:25",
+      "Toyota:26"
+    ],
+    "expected": "Abstain. The supplied driving support excerpt describes driver-monitor equipment and use but gives no replacement cost."
+  }
+]
