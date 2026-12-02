@@ -1,0 +1,76 @@
+[
+  {
+    "manual_id": "toyota_land_cruiser_2027_assistance",
+    "name": "Toyota Land Cruiser 2027 - Driving Support Excerpt",
+    "vehicle": "Toyota Land Cruiser",
+    "model": "Land Cruiser",
+    "year": "2027",
+    "file": "Land Cruiser Manual.pdf",
+    "profile": "toyota",
+    "aliases": [
+      "toyota",
+      "land cruiser",
+      "landcruiser"
+    ],
+    "scope": "Driving support excerpt; not full owner manual"
+  },
+  {
+    "manual_id": "bmw_adas_2024",
+    "name": "BMW Driver Assistance Guide (2024)",
+    "vehicle": "BMW",
+    "model": null,
+    "year": "2024",
+    "file": "BMW Manual.pdf",
+    "profile": "bmw",
+    "aliases": [
+      "bmw"
+    ],
+    "scope": "Multi-model feature guide; equipment availability is vehicle dependent"
+  },
+  {
+    "manual_id": "ford_bronco_2024",
+    "name": "Ford Bronco 2024 Quick Reference Guide",
+    "vehicle": "Ford Bronco",
+    "model": "Bronco",
+    "year": "2024",
+    "file": "Ford Bronco Manual.pdf",
+    "profile": "ford",
+    "aliases": [
+      "ford bronco",
+      "bronco"
+    ],
+    "scope": "Quick reference guide; equipment dependent"
+  },
+  {
+    "manual_id": "ford_mustang_mache_2024",
+    "name": "Ford Mustang Mach-E 2024 Quick Reference Guide",
+    "vehicle": "Ford Mustang Mach-E",
+    "model": "Mustang Mach-E",
+    "year": "2024",
+    "file": "Mustang Manual.pdf",
+    "profile": "ford",
+    "aliases": [
+      "mustang mach-e",
+      "mustang mach e",
+      "mach-e",
+      "mach e",
+      "mustang"
+    ],
+    "scope": "Mach-E only; not combustion-engine Mustang"
+  },
+  {
+    "manual_id": "porsche_cayenne_quickstart",
+    "name": "Porsche Cayenne Quick Start Guide",
+    "vehicle": "Porsche Cayenne",
+    "model": "Cayenne",
+    "year": null,
+    "file": "Porshe Manual.pdf",
+    "profile": "porsche",
+    "aliases": [
+      "porsche",
+      "porshe",
+      "cayenne"
+    ],
+    "scope": "Quick start guide including E-Hybrid; preserve equipment and powertrain qualifiers"
+  }
+]

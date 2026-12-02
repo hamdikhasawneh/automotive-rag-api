@@ -1,0 +1,36 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Generated at runtime (contain extracted manual text, logs or session records)
+results/
+tmp/
+cache/
+runs/
+*.log
+*.jsonl
+*.npy
+
+# Models and documents are obtained separately (see README)
+models/
+manuals/
+*.pdf
+*.gguf
+*.safetensors
+*.bin
+*.zip
+
+# Local configuration and secrets
+.env
+.env.*
+*.key
+*.pem
+credentials*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
