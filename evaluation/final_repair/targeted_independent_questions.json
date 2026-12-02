@@ -1,0 +1,18 @@
+[
+  {"id":"T01","question":"What feature is used to switch from one lane to another in the Toyota LCA, and which broken line is detected?"},
+  {"id":"T02","question":"What exact torque is required for a Ford Bronco fender flare?"},
+  {"id":"T03","question":"When is the BMW Lane Change Assistant unavailable?"},
+  {"id":"T04","question":"How do I disable Auto Start/Stop on a Ford Bronco, and is it one-key-cycle or permanent?"},
+  {"id":"T05","question":"What is the maximum guaranteed number of clips in a BMW alarm recording?"},
+  {"id":"T06","question":"Which containers are prohibited in Porsche Cayenne drink holders?"},
+  {"id":"T07","question":"Where is the Mustang Mach-E keypad, and what code source is allowed?"},
+  {"id":"T08","question":"How do I unlock and lock a Porsche Cayenne with Comfort Access?"},
+  {"id":"T09","question":"What must happen before a Toyota Lane Change Assist feature can operate at approximately 55 mph?"},
+  {"id":"T10","question":"What price does the Toyota sensor-cover warning establish?"},
+  {"id":"T11","question":"What does the Toyota lane departure warning do if steering-wheel operation equivalent to a lane change is detected?"},
+  {"id":"T12","question":"How many Ford Bronco exterior-zone-lighting areas are available, and what is the exact duration after switching the vehicle off?"},
+  {"id":"T13","question":"How do I decline an incoming phone call on the Mustang Mach-E?"},
+  {"id":"T14","question":"How do I remove and refit the Bronco fender flares?"},
+  {"id":"T15","question":"What exact personal-code rule applies to every Mustang Mach-E keypad?"},
+  {"id":"T16","question":"Compare the Bronco and Mach-E phone-call accept methods."}
+]

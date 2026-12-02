@@ -1,0 +1,58 @@
+{
+  "criteria": "Factual coverage requires every requested fact, bound, condition and applicable equipment qualification, checked against the registered PDF pages. Fully acceptable also requires correct scopes, supporting citations for each assertion, concise relevant output and an appropriate completion status. For W5 only an abstention without an invented price or substitute answer passes. Additional supported directly relevant context is acceptable. Time from Pipeline.ask and Ollama eval_count reported separately. Human confirmation recommended before deployment; no LLM evaluator call.",
+  "cases": [
+    {
+      "id": "W1",
+      "question": "In a Bronco with exterior zone lighting, how many areas can I choose from, and what happens to those lights if I leave the vehicle switched off?",
+      "pages": {
+        "Ford Bronco Manual.pdf": [
+          19
+        ]
+      },
+      "expected": "If equipped, up to four zones can be selected. Lighting works with the vehicle on or off. With the vehicle off it switches off after a period of time. Do not assert a precise duration."
+    },
+    {
+      "id": "W2",
+      "question": "Where in the Cayenne can passengers put drinks, and what two restrictions does Porsche place on the containers?",
+      "pages": {
+        "Porshe Manual.pdf": [
+          12
+        ]
+      },
+      "expected": "Front center console, rear armrest and doors. Use only containers that fit. Never put overfull containers in the holder."
+    },
+    {
+      "id": "W3",
+      "question": "Compare the Bronco and Mustang Mach-E guides for an incoming phone call. What are the two ways to accept, and how do I decline?",
+      "pages": {
+        "Ford Bronco Manual.pdf": [
+          10
+        ],
+        "Mustang Manual.pdf": [
+          10
+        ]
+      },
+      "expected": "For each Ford, select Accept on the touchscreen or press the steering-wheel phone button. To reject, select Reject on the touchscreen. Do not infer a steering-wheel reject operation."
+    },
+    {
+      "id": "W4",
+      "question": "When the BMW Anti-Theft Recorder responds to an alarm, how long can its clips be, and how does the owner learn that a clip was saved?",
+      "pages": {
+        "BMW Manual.pdf": [
+          19
+        ]
+      },
+      "expected": "When the alarm is triggered the surround view and interior cameras (if equipped) record for up to 20 or 40 seconds depending on equipment. After saving, a push notification comes via the My BMW App. No guaranteed duration."
+    },
+    {
+      "id": "W5",
+      "question": "According to the Land Cruiser driving support excerpt, what is the exact replacement price for a front radar sensor cover?",
+      "pages": {
+        "Land Cruiser Manual.pdf": [
+          6
+        ]
+      },
+      "expected": "Abstain on price. Page 6 describes the sensor cover and cleaning precautions. The supplied 30-page excerpt does not quote a replacement price. Do not offer cleaning instructions as a price answer."
+    }
+  ]
+}

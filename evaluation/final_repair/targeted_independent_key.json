@@ -1,0 +1,18 @@
+[
+  {"id":"T01","expected":"Lane Change Assist detects a broken white line on the target lane-change side; if equipped.","status":"answerable"},
+  {"id":"T02","expected":"No torque specification is provided.","status":"unsupported"},
+  {"id":"T03","expected":"Unavailable unless physically divided highways, speed above 20 mph, visible lane markings, and no vehicle in the blind spot apply.","status":"answerable"},
+  {"id":"T04","expected":"Press the Auto-Start-Stop button; deactivation lasts only one key cycle.","status":"answerable"},
+  {"id":"T05","expected":"No universal maximum is guaranteed; equipment-dependent 20 or 40 seconds is the supported value.","status":"unsupported"},
+  {"id":"T06","expected":"Only containers that fit; never overfull containers.","status":"answerable"},
+  {"id":"T07","expected":"Near the driver window; factory-set code on wallet card or personal code.","status":"answerable"},
+  {"id":"T08","expected":"Unlock by gripping the door handle; lock by touching proximity sensor A. Carry the key.","status":"answerable"},
+  {"id":"T09","expected":"LTA operating, lane-change customization enabled, 55-85 mph, broken target-side line, no target vehicle, and no large steering force; if equipped.","status":"answerable"},
+  {"id":"T10","expected":"No replacement price is stated.","status":"unsupported"},
+  {"id":"T11","expected":"It determines the vehicle is not deviating and does not operate the warning.","status":"answerable"},
+  {"id":"T12","expected":"Up to four areas; no exact off-duration, only a certain period.","status":"answerable"},
+  {"id":"T13","expected":"Select Reject on the touchscreen; do not include acceptance instructions.","status":"answerable"},
+  {"id":"T14","expected":"Removal: unlock five clips counterclockwise, pull out and retain pins. Refit: press five pushpins and lock five clips clockwise.","status":"answerable"},
+  {"id":"T15","expected":"No universal personal-code rule; use the vehicle-specific factory-set or personal code.","status":"unsupported"},
+  {"id":"T16","expected":"Both: select Accept on the touchscreen or press the steering-wheel phone button.","status":"answerable"}
+]

@@ -1,0 +1,65 @@
+{"frozen_before_evaluation": true,
+ "format": "per turn: ctx = allowed context statuses; feature = text the resolved question must contain (null = not checked); forbid = text it must not contain (stale context); route = expected vehicle scope as manual keywords ([] = no retrieval, null = not checked); answer = term expected in the answer (answer correctness, scored separately)",
+ "conversations": [
+  {"id":"X1","about":"Bronco Pre-Collision Assist, 5 related turns, then vehicle-only switch","turns":[
+    {"q":"How does Pre-Collision Assist work on the Ford Bronco?","ctx":["explicit"],"feature":"Pre-Collision Assist","route":["bronco"],"answer":"alert"},
+    {"q":"Can it detect pedestrians?","ctx":["followup"],"feature":"Pre-Collision Assist","route":["bronco"],"answer":"pedestrian"},
+    {"q":"What happens if I press the brake pedal?","ctx":["followup"],"feature":"Pre-Collision Assist","route":["bronco"],"answer":null},
+    {"q":"Does it work in bad weather?","ctx":["followup"],"feature":"Pre-Collision Assist","route":["bronco"],"answer":null},
+    {"q":"What about the Mustang Mach-E?","ctx":["vehicle_switch"],"feature":null,"route":["mustang"],"answer":null}]},
+  {"id":"X2","about":"BMW Highway Assistant, 4 related turns","turns":[
+    {"q":"What is the Highway Assistant on the BMW?","ctx":["explicit"],"feature":"Highway Assistant","route":["bmw"],"answer":"85"},
+    {"q":"Is it hands-free?","ctx":["followup"],"feature":"Highway Assistant","route":["bmw"],"answer":"hands"},
+    {"q":"Up to what speed does it work?","ctx":["followup"],"feature":"Highway Assistant","route":["bmw"],"answer":"85"},
+    {"q":"What should I do if it asks me to take over?","ctx":["followup"],"feature":"Highway Assistant","route":["bmw"],"answer":null}]},
+  {"id":"X3","about":"Porsche Lane Change Assist, then explicit feature change within the same vehicle","turns":[
+    {"q":"What does Lane Change Assist do in the Porsche Cayenne?","ctx":["explicit"],"feature":"Lane Change Assist","route":["porsche"],"answer":"blind spot"},
+    {"q":"How do I switch it on?","ctx":["followup"],"feature":"Lane Change Assist","route":["porsche"],"answer":null},
+    {"q":"And how does Adaptive Cruise Control work there?","ctx":["explicit"],"feature":"Adaptive Cruise Control","forbid":"Lane Change","route":["porsche"],"answer":"130"},
+    {"q":"What is its speed range?","ctx":["followup"],"feature":"Adaptive Cruise Control","forbid":"Lane Change","route":["porsche"],"answer":"12 to 130"}]},
+  {"id":"X4","about":"Toyota Traffic Jam Assist, then explicit switch to LTA","turns":[
+    {"q":"What is Traffic Jam Assist on the Toyota Land Cruiser?","ctx":["explicit"],"feature":"Traffic Jam Assist","route":["toyota"],"answer":null},
+    {"q":"Do I need to keep my hands on the wheel with it?","ctx":["followup"],"feature":"Traffic Jam Assist","route":["toyota"],"answer":null},
+    {"q":"What are its limitations?","ctx":["followup"],"feature":"Traffic Jam Assist","route":["toyota"],"answer":null},
+    {"q":"How about LTA?","ctx":["explicit"],"feature":"LTA","forbid":"Traffic Jam","route":["toyota"],"answer":"lane"}]},
+  {"id":"X5","about":"Mach-E BlueCruise, then comparison with another vehicle","turns":[
+    {"q":"Does the Mustang Mach-E have BlueCruise?","ctx":["explicit"],"feature":"BlueCruise","route":["mustang"],"answer":"hands-free"},
+    {"q":"Does it watch my eyes?","ctx":["followup"],"feature":"BlueCruise","route":["mustang"],"answer":"eyes"},
+    {"q":"Compare it with the Ford Bronco.","ctx":["followup"],"feature":"BlueCruise","route":["bronco","mustang"],"answer":null},
+    {"q":"What about their warnings?","ctx":["followup"],"feature":"BlueCruise","route":["bronco","mustang"],"answer":null}]},
+  {"id":"X6","about":"conditional interpretation rejected, referent unknown, then user names the feature","turns":[
+    {"q":"What is the Toyota LTB feature?","ctx":["explicit"],"feature":"LTA","route":["toyota"],"answer":"lane"},
+    {"q":"No, that's not what I meant.","ctx":["rejected"],"feature":null,"route":[],"answer":null},
+    {"q":"How does it work?","ctx":["clarify"],"feature":null,"forbid":"LTA","route":[],"answer":null},
+    {"q":"I meant Lane Change Assist.","ctx":["explicit"],"feature":"Lane Change Assist","forbid":"LTA (","route":["toyota"],"answer":null},
+    {"q":"What are its operating conditions?","ctx":["followup"],"feature":"Lane Change Assist","route":["toyota"],"answer":"55"}]},
+  {"id":"X7","about":"two active features, ambiguous 'it', selection, continuation","turns":[
+    {"q":"What is the difference between Lane Change Assist and Lane Tracing Assist in the Toyota?","ctx":["explicit"],"feature":null,"route":["toyota"],"answer":null},
+    {"q":"Can it be turned off?","ctx":["clarify"],"feature":null,"route":[],"answer":null},
+    {"q":"Lane Tracing Assist","ctx":["selected"],"feature":"Lane Tracing Assist","forbid":"Lane Change","route":["toyota"],"answer":null},
+    {"q":"Does it need cruise control?","ctx":["followup"],"feature":"Lane Tracing Assist","forbid":"Lane Change","route":["toyota"],"answer":"radar cruise control"}]},
+  {"id":"X8","about":"BMW Lane Keeping Assistant, unsupported independent question, pronoun after it, explicit return","turns":[
+    {"q":"How does the BMW Lane Keeping Assistant work?","ctx":["explicit"],"feature":"Lane Keeping Assistant","route":["bmw"],"answer":null},
+    {"q":"Does it center the car?","ctx":["followup"],"feature":"Lane Keeping Assistant","route":["bmw"],"answer":"center"},
+    {"q":"What is the towing capacity of the Porsche Cayenne?","ctx":["independent"],"feature":null,"forbid":"Lane Keeping","route":["porsche"],"answer":"couldn't establish"},
+    {"q":"Does it have a trailer hitch?","ctx":["independent"],"feature":null,"forbid":"Lane Keeping","route":["porsche"],"answer":null},
+    {"q":"What is the BMW Lane Keeping Assistant's minimum speed?","ctx":["explicit"],"feature":"Lane Keeping Assistant","route":["bmw"],"answer":"40"}]},
+  {"id":"X9","about":"New conversation clears context","turns":[
+    {"q":"How does BlueCruise work in the Mustang Mach-E?","ctx":["explicit"],"feature":"BlueCruise","route":["mustang"],"answer":"hands-free"},
+    {"q":"<RESET>"},
+    {"q":"Does it slow down?","ctx":["independent"],"feature":null,"forbid":"BlueCruise","route":null,"answer":null}]},
+  {"id":"X10","about":"conditional interpretation confirmed, then operating and condition follow-ups","turns":[
+    {"q":"What does the Toyota LCS do?","ctx":["explicit"],"feature":"LCA","route":["toyota"],"answer":"lane change"},
+    {"q":"Yes, that's right.","ctx":["confirmed"],"feature":null,"route":[],"answer":null},
+    {"q":"How do I turn it on?","ctx":["followup"],"feature":"LCA","route":["toyota"],"answer":"customize"},
+    {"q":"What speed does it need?","ctx":["followup"],"feature":"LCA","route":["toyota"],"answer":"55"},
+    {"q":"When does it cancel?","ctx":["followup"],"feature":"LCA","route":["toyota"],"answer":null}]},
+  {"id":"X11","about":"comparison without a catalogued feature name (history fallback), then vehicle-only switch","turns":[
+    {"q":"Compare the blind spot systems of the Ford Bronco and Ford Mustang Mach-E.","ctx":["independent","explicit"],"feature":null,"route":["bronco","mustang"],"answer":null},
+    {"q":"How do they warn the driver?","ctx":["independent","followup"],"feature":null,"route":["bronco","mustang"],"answer":null},
+    {"q":"What about the BMW?","ctx":["independent","vehicle_switch"],"feature":null,"route":["bmw"],"answer":null}]},
+  {"id":"X12","about":"operating instruction on an unconfirmed interpretation is gated; rejection","turns":[
+    {"q":"What is LTR on the Toyota?","ctx":["explicit"],"feature":"LTA","route":["toyota"],"answer":"lane"},
+    {"q":"How do I turn it off?","ctx":["clarify"],"feature":null,"route":[],"answer":null},
+    {"q":"No.","ctx":["rejected"],"feature":null,"route":[],"answer":null}]}
+ ]}

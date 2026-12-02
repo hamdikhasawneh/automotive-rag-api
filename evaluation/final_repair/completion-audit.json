@@ -1,0 +1,12 @@
+{
+  "backup_changed": [],
+  "protected_changed": [],
+  "v4_changed": [
+    "grounding.py",
+    "pipeline.py",
+    "retrieval.py",
+    "routing.py",
+    "results\\ui-smoke.json"
+  ],
+  "protected_count": 2116
+}

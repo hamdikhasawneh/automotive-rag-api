@@ -1,0 +1,22 @@
+[
+  {"id":"I01","expected":"Mustang Mach-E: heated exterior mirrors turn on with the heated rear window.","status":"answerable"},
+  {"id":"I02","expected":"The procedure itself is numbered but the question mistakenly asks for a duration; retain no unrelated duration.","status":"unsupported"},
+  {"id":"I03","expected":"Mach-E keypad near the driver window; press each number within five seconds.","status":"answerable"},
+  {"id":"I04","expected":"Front center console, rear armrest, and doors.","status":"answerable"},
+  {"id":"I05","expected":"Use only containers that fit; never put overfull containers in the holder.","status":"answerable"},
+  {"id":"I06","expected":"20 or 40 seconds depending on vehicle equipment.","status":"answerable"},
+  {"id":"I07","expected":"No replacement price is specified.","status":"unsupported"},
+  {"id":"I08","expected":"Up to four exterior-zone areas.","status":"answerable"},
+  {"id":"I09","expected":"When switched off, lighting turns off after a certain period.","status":"answerable"},
+  {"id":"I10","expected":"Each Ford: select Accept on the touchscreen or press the steering-wheel phone button.","status":"answerable"},
+  {"id":"I11","expected":"Select Reject on the touchscreen; do not infer a steering-wheel reject operation.","status":"answerable"},
+  {"id":"I12","expected":"Physically divided highway, above 20 mph, visible lane markings, and no vehicle in the blind spot.","status":"answerable"},
+  {"id":"I13","expected":"Carry the key and grip the door handle.","status":"answerable"},
+  {"id":"I14","expected":"Carry the key and touch the proximity sensor at the door handle.","status":"answerable"},
+  {"id":"I15","expected":"If equipped, when a broken white line is on the lane-change target side.","status":"answerable"},
+  {"id":"I16","expected":"Five pushpins.","status":"answerable"},
+  {"id":"I17","expected":"Brake-operation sounds or a changed pedal response do not indicate a malfunction.","status":"answerable"},
+  {"id":"I18","expected":"No guaranteed operating distance is specified.","status":"unsupported"},
+  {"id":"I19","expected":"Automatic stop/restart reduces fuel consumption.","status":"answerable"},
+  {"id":"I20","expected":"No universal code is specified; the owner's wallet card and a personal code differ by vehicle.","status":"unsupported"}
+]

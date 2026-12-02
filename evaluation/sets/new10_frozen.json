@@ -1,0 +1,24 @@
+{"frozen_before_implementation": true,
+ "note": "Expected outcomes written before any code change. 'answer' terms must appear in the displayed answer; 'forbid' must not.",
+ "items": [
+  {"id":"N1","q":"What does PCM stand for in the Porsche Cayenne?","norm":"unchanged","answer":["Porsche Communication Management"],"forbid":["does not fully establish"]},
+  {"id":"N2","q":"What is the Toyota TDA used for?","norm":"unchanged","answer":["Trailer"],"forbid":[]},
+  {"id":"N3","q":"How does PMC work in the Porsche Cayenne?","norm":"corrected:PCM|clarify","answer":null,"forbid":[]},
+  {"id":"N4","q":"What does UWB do on the BMW?","norm":"unchanged","answer":["Ultra Wide"],"forbid":[]},
+  {"id":"N5","q":"How does Highway Asistant work on the BMW?","norm":"corrected:Assistant","answer":["85 mph"],"forbid":[]},
+  {"id":"N6","q":"What is BlueCrusie?","norm":"corrected:BlueCruise","answer":["hands-free"],"forbid":["does not fully establish"]},
+  {"id":"N7","q":"What is Toyota PDS?","norm":"clarify","answer":["Did you mean"],"forbid":[]},
+  {"id":"N8","q":"What is Pre-Collision Assist?","norm":"unchanged","answer":["may activate"],"forbid":["does not fully establish"]},
+  {"id":"N9","q":"Compare BlueCruise in the Mach-E and Bronco.","norm":"unchanged","answer":["hands-free","Bronco"],"forbid":[]},
+  {"id":"N10","q":"Does the BMW have ABS?","norm":"unchanged","answer":["couldn't establish"],"forbid":[]}
+ ],
+ "manual_basis": {
+  "N1":"Porsche quick start: 'PCM (Porsche Communication Management)' in the text (abbreviation pair extracted from the corpus)",
+  "N2":"Toyota excerpt: 'TDA (Trailer Driving Assist)' restricted-functions table, p.12",
+  "N4":"BMW guide: 'UWB (Ultra Wide-Band)'",
+  "N5":"BMW guide: Highway Assistant hands-free up to 85 mph (p.7/9)",
+  "N6":"Mach-E guide p.23: BlueCruise enables hands-free highway driving",
+  "N8":"Bronco p.25 and Mach-E p.22: Automatic emergency braking may activate if a collision is imminent",
+  "N9":"Mach-E p.23 documents BlueCruise; the Bronco quick reference guide does not describe BlueCruise -> a genuine comparison gap must be reported for Bronco",
+  "N10":"ABS not described in the BMW driver assistance guide -> abstain"
+ }}

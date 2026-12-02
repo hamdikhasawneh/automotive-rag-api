@@ -1,0 +1,82 @@
+{
+  "utc": "2026-11-24T10:47:48.407134+00:00",
+  "sha256": {
+    "app.py": "d7b9ad1e3bc1a6e8cf4a4036aeb50765f1fd5da3da4b06a92b6e10dab6ad7a24",
+    "environment.py": "8a2390215f84186abc7975a6cf42b01c0836257d099c57363564483a548f148d",
+    "freeze.py": "644d39980b75b21899926ce869acba462bab10389ecc571dc8e50013a26463e8",
+    "grounding.py": "e3419002806da6f72d180c374c53573d07911d24ea878ff7254705fa777b28b7",
+    "holdout_run.py": "e10f7ddcf5a40c3ccdacfbe1e4521888b2276c60bdc4c9fc5f4c331ec01c547e",
+    "ingest.py": "0f1461120864e943576e3b1a19f4848a1ff0e0c4327d8a4147d615f68ef98a9c",
+    "legacy_rules.py": "cfac29e5f932ffd6a48e69df6a0ca92a294a300327e5d63f6cee534078cba88c",
+    "original_ui_assets.py": "7ae8e6dfdfde730d9f2075f16c8b7c2e0ef1fcac07800a083dae5d8913dcbc43",
+    "pipeline.py": "2d974a9f4aa94974a784fb69e6eb9e3cf9d57c2b87f7764b2b02d8b684ecfbae",
+    "regression.py": "be21544f40e65b1cc9a356a2254428c7b31f4eb8acb8f95311c45bd43a28494d",
+    "retrieval.py": "3f29e6ddf6e237c073d93629d5985eca8efe62a281bc4abb9908a662dbd6c86a",
+    "routing.py": "9c4dd3c5f121da5a170807924c0b798b52d5c32e9be68455569a738e526b68bb",
+    "smoke.py": "5292f156cb447b2e4ba0d6be03a93d700df05ab52f1c8b5c2e518662a72cdb34",
+    "tests\\test_selection.py": "1f485668923be17ace179939be7047f34d910583f68384bfd60678d6e3c315cf",
+    "tests\\test_sources.py": "278a4d6af3524d36d6c710bfd461e3c964a8c75099fc3ec20ea782e026d36b2a",
+    "tests\\test_v4.py": "2126da5bd452124bd2337cd047adc4ee68cae48a6b6d66452f1ce9e64a5d06f1",
+    "audit\\check.py": "5405ae40c9a6eea06298dc0ef7ff71d1ea59d8c67a0f222ec8bfc9dbedc16ad7",
+    "manuals.json": "6b4b1d46a12412aab5117aa93b7680d3ec7d0eb65e4b23113b572a5ba633ed4a",
+    "holdout\\key.json": "74b68620bdf2278870f33a823e48fd5b01ad65116a33598de7c2c092b266e944",
+    "holdout\\questions.json": "99f07246b850489ca3fe8a87f6c531066b3aa98915c1bd8fd0e9af722a4c32f7",
+    "results\\ingestion-20261124T103314Z.json": "8af2af87af5a7223d4e8150b3e41979865c481b75158b3b0fd464cb7d7ffcbc2",
+    "cache\\vectors-4d6b8d4a444292099607b9bf37c0e4d1668e3ed701a09c09bc2da29c6d741ba6.npy": "d852baca9880e7d874bc0a870fa9f58fa0334b7d877cafded9788675563e1c91"
+  },
+  "model": "qwen2.5:3b",
+  "ollama_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "options": {
+    "temperature": 0,
+    "num_ctx": 4096,
+    "num_thread": 6,
+    "num_batch": 128
+  },
+  "num_predict": 220,
+  "keep_alive": "2h",
+  "embeddings_and_reranker": {
+    "sentence-transformers/all-MiniLM-L6-v2": {
+      "snapshot": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "sha256": {
+        "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+        "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+        "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+        "README.md": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+        "sentence_bert_config.json": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+        "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+        "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+        "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "1_Pooling\\config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23"
+      }
+    },
+    "cross-encoder/ms-marco-MiniLM-L-6-v2": {
+      "snapshot": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+      "sha256": {
+        "config.json": "380e02c93f431831be65d99a4e7e5f67c133985bf2e77d9d4eba46847190bacc",
+        "model.safetensors": "821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae",
+        "special_tokens_map.json": "3c3507f36dff57bce437223db3b3081d1e2b52ec3e56ee55438193ecb2c94dd6",
+        "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+        "tokenizer_config.json": "a5c2e5a7b1a29a0702cd28c08a399b5ecc110c263009d17f7e3b415f25905fd8",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      }
+    }
+  },
+  "corpus_sha256": "4d6b8d4a444292099607b9bf37c0e4d1668e3ed701a09c09bc2da29c6d741ba6",
+  "prompt_sha256": "424ed73344fb58622d4a8d75970ef7986eceb7e51c0e4e1f299cd729f0f1bb32",
+  "pdfs": {
+    "Land Cruiser Manual.pdf": "91f703426883e5ee913add8fbfbd94e3899ceaa79e58181a24277a5425f04f7d",
+    "BMW Manual.pdf": "09c4409a5c34df67b84534ca4a86e14e366d86f0e6356212653cf3cfa900066a",
+    "Ford Bronco Manual.pdf": "cfc12308dad8451a4c7c240cd778b9e3bf872cf3e1c63e6297ebe7db50ec9b47",
+    "Mustang Manual.pdf": "75466d0054e0385f907082c2099ad9ae54bea578c91e3e98a40e5adc5915dbcd",
+    "Porshe Manual.pdf": "17eede25b9d0e5a3ca739a374d950da0a677db14d1eb493a2a3e193516967076"
+  },
+  "packages": {
+    "gradio": "6.31.0",
+    "pymupdf": "2.1",
+    "torch": "2.15.0",
+    "sentence-transformers": "6.2.0",
+    "rank-bm25": "0.2.2"
+  }
+}
